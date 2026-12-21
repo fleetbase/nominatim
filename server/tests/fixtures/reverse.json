@@ -1,0 +1,25 @@
+{
+    "place_id": 159276938,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 240109189,
+    "lat": "48.8588897",
+    "lon": "2.320041",
+    "category": "highway",
+    "type": "residential",
+    "place_rank": 26,
+    "importance": 0.1,
+    "addresstype": "road",
+    "name": "Rue de Bourgogne",
+    "display_name": "35, Rue de Bourgogne, Paris, Île-de-France, 75007, France",
+    "address": {
+        "house_number": "35",
+        "road": "Rue de Bourgogne",
+        "city": "Paris",
+        "state": "Île-de-France",
+        "postcode": "75007",
+        "country": "France",
+        "country_code": "fr"
+    },
+    "boundingbox": ["48.8568897", "48.8608897", "2.318041", "2.322041"]
+}

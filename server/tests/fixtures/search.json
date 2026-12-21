@@ -1,0 +1,28 @@
+[
+    {
+        "place_id": 131646367,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 90394420,
+        "lat": "52.5166047",
+        "lon": "13.3809897",
+        "category": "highway",
+        "type": "pedestrian",
+        "place_rank": 26,
+        "importance": 0.4,
+        "addresstype": "road",
+        "name": "Pariser Platz",
+        "display_name": "1, Pariser Platz, Mitte, Berlin, 10117, Deutschland",
+        "address": {
+            "house_number": "1",
+            "road": "Pariser Platz",
+            "suburb": "Mitte",
+            "city": "Berlin",
+            "state": "Berlin",
+            "postcode": "10117",
+            "country": "Deutschland",
+            "country_code": "de"
+        },
+        "boundingbox": ["52.5161167", "52.5166047", "13.3758440", "13.3809897"]
+    }
+]

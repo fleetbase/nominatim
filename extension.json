@@ -1,0 +1,9 @@
+{
+    "name": "nominatim",
+    "version": "0.0.1",
+    "description": "Nominatim (OpenStreetMap) geocoding provider for Fleetbase",
+    "repository": "https://github.com/fleetbase/nominatim",
+    "license": "AGPL-3.0-or-later",
+    "author": "Fleetbase Pte Ltd <hello@fleetbase.io>",
+    "api": "composer.json"
+}
