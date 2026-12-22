@@ -1,4 +1,7 @@
 <p align="center">
+    <a href="https://nominatim.org"><img src="https://raw.githubusercontent.com/osm-search/nominatim-ui/master/public/theme/logo.png" alt="Nominatim" height="100" /></a>
+</p>
+<p align="center">
     <strong>Nominatim for Fleetbase</strong>
 </p>
 <p align="center">
@@ -111,3 +114,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Bug reports and pull requests are welcom
 ## License
 
 [AGPL-3.0-or-later](LICENSE.md). Free to use, change and share under its terms.
+
+The Nominatim name and logo belong to the Nominatim project and are shown here only to identify it. This extension is made by Fleetbase and is not affiliated with or endorsed by the Nominatim project.
