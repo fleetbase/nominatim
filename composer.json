@@ -1,6 +1,6 @@
 {
     "name": "fleetbase/nominatim-api",
-    "version": "0.0.1",
+    "version": "0.1.0",
     "description": "Nominatim (OpenStreetMap) geocoding provider for Fleetbase",
     "keywords": [
         "fleetbase",
@@ -42,6 +42,11 @@
         "psr-4": {
             "Fleetbase\\Nominatim\\Tests\\": "server/tests/"
         }
+    },
+    "archive": {
+        "exclude": [
+            "/server/stubs"
+        ]
     },
     "minimum-stability": "dev",
     "prefer-stable": true,
