@@ -1,4 +1,7 @@
 <p align="center">
+    <a href="https://nominatim.org"><img src="https://raw.githubusercontent.com/osm-search/nominatim-ui/master/public/theme/logo.png" alt="Nominatim" height="100" /></a>
+</p>
+<p align="center">
     <strong>Nominatim for Fleetbase</strong>
 </p>
 <p align="center">
@@ -24,7 +27,7 @@ Free and open source, under the AGPL-3.0 license.
 
 **From the console.** Open **Extensions**, find **Nominatim** and choose **Install**.
 
-**With Composer.** In the API directory of a source install:
+**With Composer.** In the `api/extensions` directory of a source install, where Fleetbase's registry is already set up:
 
 ```bash
 composer require fleetbase/nominatim-api
@@ -86,6 +89,7 @@ The tests need neither Fleet-Ops nor a geocoding server. They use recorded respo
 │   │   └── Support/NominatimGeocoder.php          the settings fields and the geocoder factory
 │   ├── stubs                                Fleet-Ops stand-ins for tests and static analysis
 │   └── tests
+├── docs/listing.md                          the text of the registry listing
 ├── composer.json
 └── extension.json
 ```
@@ -111,3 +115,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Bug reports and pull requests are welcom
 ## License
 
 [AGPL-3.0-or-later](LICENSE.md). Free to use, change and share under its terms.
+
+The Nominatim name and logo belong to the Nominatim project and are shown here only to identify it. This extension is made by Fleetbase and is not affiliated with or endorsed by the Nominatim project.
